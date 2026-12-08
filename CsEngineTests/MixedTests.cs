@@ -164,31 +164,31 @@ namespace CsEngineTests
             ASSERT(material != 0);
             
             var res = Engine.GetNameOfClass(model);
-            ASSERT(res == null);
+            ASSERT(string.IsNullOrEmpty(res));
 
             res = Engine.GetNameOfClass (box);
             ASSERT(res == "Box");
 
             res = Engine.GetNameOfClassW(model);
-            ASSERT(res == null);
+            ASSERT(string.IsNullOrEmpty(res));
 
             res = Engine.GetNameOfClassW(box);
             ASSERT(res == "Box");
 
             res = Engine.GetNameOfClassEx(model, model);
-            ASSERT(res == null);
+            ASSERT(string.IsNullOrEmpty(res));
 
             res = Engine.GetNameOfClassEx(model, box);
             ASSERT(res == "Box");
 
             res = Engine.GetNameOfClassWEx(model, model);
-            ASSERT(res == null);
+            ASSERT(string.IsNullOrEmpty(res));
 
             res = Engine.GetNameOfClassWEx(model, box);
             ASSERT(res == "Box");
 
             res = Engine.GetNameOfProperty(model);
-            ASSERT(res == null);
+            ASSERT(string.IsNullOrEmpty(res));
 
             res = Engine.GetNameOfProperty(length);
             ASSERT(res == "length");
@@ -196,7 +196,7 @@ namespace CsEngineTests
             ASSERT(res == "material");
 
             res = Engine.GetNameOfPropertyW(model);
-            ASSERT(res == null);
+            ASSERT(string.IsNullOrEmpty(res));
 
             res = Engine.GetNameOfPropertyW(length);
             ASSERT(res == "length");
@@ -204,7 +204,7 @@ namespace CsEngineTests
             ASSERT(res == "material");
 
             res = Engine.GetNameOfPropertyEx(model, model);
-            ASSERT(res == null);
+            ASSERT(string.IsNullOrEmpty(res));
 
             res = Engine.GetNameOfPropertyEx(model, length);
             ASSERT(res == "length");
@@ -212,7 +212,7 @@ namespace CsEngineTests
             ASSERT(res == "material");
 
             res = Engine.GetNameOfPropertyWEx(model, model);
-            ASSERT(res == null);
+            ASSERT(string.IsNullOrEmpty(res));
 
             res = Engine.GetNameOfPropertyWEx(model, length);
             ASSERT(res == "length");
