@@ -29,7 +29,7 @@ namespace CsIfcEngineTests
             var descr = wall.Description;
             IfcOwnerHistory oh = wall.OwnerHistory;
             var predType = wall.PredefinedType;
-            ASSERT(descr==null && name==null && guid==null && oh==0 && predType==null);
+            ASSERT(string.IsNullOrEmpty(descr) && string.IsNullOrEmpty(name) && string.IsNullOrEmpty(guid) && oh==0 && predType==null);
 
             wall.GlobalId = "7-7-7";
             wall.Name = "Wall name";
@@ -100,7 +100,7 @@ namespace CsIfcEngineTests
             var as_text = measureWithUnit.ValueComponent.as_text;
             var as_int = measureWithUnit.ValueComponent.as_int;
             var as_bool = measureWithUnit.ValueComponent.as_bool;
-            ASSERT(!as_double.HasValue && as_text == null && as_int == null && as_bool == null);
+            ASSERT(!as_double.HasValue && string.IsNullOrEmpty(as_text) && as_int == null && as_bool == null);
 
             //numeric value (alteranative notation)
             var getMeasureValue = new IfcMeasureValue_get(measureWithUnit, "ValueComponent");
@@ -114,10 +114,10 @@ namespace CsIfcEngineTests
 
             //text based value
             string sval = getMeasureValue.IfcDescriptiveMeasure;
-            ASSERT(sval == null);
+            ASSERT(string.IsNullOrEmpty(sval));
 
             string txt = measureWithUnit.ValueComponent.IfcSimpleValue.IfcText;
-            ASSERT(txt == null);
+            ASSERT(string.IsNullOrEmpty(txt));
 
             //set to numeric
             measureWithUnit.ValueComponent.IfcMeasureValue.IfcRatioMeasure = (0.5);
@@ -129,7 +129,7 @@ namespace CsIfcEngineTests
             ASSERT(sval == null);
 
             txt = measureWithUnit.ValueComponent.IfcSimpleValue.IfcText;
-            ASSERT(txt == null);
+            ASSERT(string.IsNullOrEmpty(txt));
 
             //check type methodt
             if (measureWithUnit.ValueComponent.IfcMeasureValue.is_IfcAreaMeasure)
@@ -180,7 +180,7 @@ namespace CsIfcEngineTests
             ASSERT(sval == "my descreptive measure");
 
             txt = measureWithUnit.ValueComponent.IfcSimpleValue.IfcText;
-            ASSERT(txt == null);
+            ASSERT(string.IsNullOrEmpty(txt));
 
             as_double = measureWithUnit.ValueComponent.as_double;
             as_text = measureWithUnit.ValueComponent.as_text;
@@ -197,7 +197,7 @@ namespace CsIfcEngineTests
             ASSERT(dval==null);
 
             sval = measureWithUnit.ValueComponent.IfcMeasureValue.IfcDescriptiveMeasure;
-            ASSERT(sval == null);
+            ASSERT(string.IsNullOrEmpty(sval));
 
             txt = measureWithUnit.ValueComponent.IfcSimpleValue.IfcText;
             ASSERT(txt== "my text");

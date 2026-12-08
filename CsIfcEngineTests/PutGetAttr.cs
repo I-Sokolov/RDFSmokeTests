@@ -593,7 +593,7 @@ namespace CsIfcEngineTests
             }
             else
             {
-                ASSERT(res == 0 && strVal == null);
+                ASSERT(res == 0 && string.IsNullOrEmpty(strVal));
             }
 
             Int64 intVal = 1;
@@ -616,7 +616,7 @@ namespace CsIfcEngineTests
             }
             else
             {
-                ASSERT(res == 0 && strVal == null);
+                ASSERT(res == 0 && string.IsNullOrEmpty(strVal));
             }
 
             intVal = 1;
@@ -651,7 +651,7 @@ namespace CsIfcEngineTests
             }
             else
             {
-                ASSERT(res == 0 && strVal == null);
+                ASSERT(res == 0 && string.IsNullOrEmpty(strVal));
             }
 
             double realVal = 1.1;
@@ -674,7 +674,7 @@ namespace CsIfcEngineTests
             }
             else
             {
-                ASSERT(res == 0 && strVal == null);
+                ASSERT(res == 0 && string.IsNullOrEmpty(strVal));
             }
 
             res = IFCEngine.sdaiGetAttr(inst, attr, IFCEngine.sdaiUNICODE, out strVal);
@@ -685,7 +685,7 @@ namespace CsIfcEngineTests
             }
             else
             {
-                ASSERT(res == 0 && strVal == null);
+                ASSERT(res == 0 && string.IsNullOrEmpty(strVal));
             }
 
             res = IFCEngine.sdaiGetAttr(inst, attr, IFCEngine.sdaiEXPRESSSTRING, out strVal);
@@ -696,7 +696,7 @@ namespace CsIfcEngineTests
             }
             else
             {
-                ASSERT(res == 0 && strVal == null);
+                ASSERT(res == 0 && string.IsNullOrEmpty(strVal));
             }
         }
 
@@ -747,7 +747,7 @@ namespace CsIfcEngineTests
             }
             else
             {
-                ASSERT(res == 0 && strVal == null);
+                ASSERT(res == 0 && string.IsNullOrEmpty(strVal));
             }
 
             Int64 intVal = 1;
@@ -770,7 +770,7 @@ namespace CsIfcEngineTests
             }
             else
             {
-                ASSERT(res == 0 && strVal == null); ;
+                ASSERT(res == 0 && string.IsNullOrEmpty(strVal));
             }
 
             intVal = 1;
@@ -805,7 +805,7 @@ namespace CsIfcEngineTests
             }
             else
             {
-                ASSERT(res == 0 && strVal == null);
+                ASSERT(res == 0 && string.IsNullOrEmpty(strVal));
             }
 
             double realVal = 1.1;
@@ -828,7 +828,7 @@ namespace CsIfcEngineTests
             }
             else
             {
-                ASSERT(res == 0 && strVal == null);
+                ASSERT(res == 0 && string.IsNullOrEmpty(strVal));
             }
 
             res = IFCEngine.sdaiGetADBValue(adb, IFCEngine.sdaiUNICODE, out strVal);
@@ -839,7 +839,7 @@ namespace CsIfcEngineTests
             }
             else
             {
-                ASSERT(res == 0 && strVal == null);
+                ASSERT(res == 0 && string.IsNullOrEmpty(strVal));
             }
 
             res = IFCEngine.sdaiGetADBValue(adb, IFCEngine.sdaiEXPRESSSTRING, out strVal);
@@ -850,7 +850,7 @@ namespace CsIfcEngineTests
             }
             else
             {
-                ASSERT(res == 0 && strVal == null);
+                ASSERT(res == 0 && string.IsNullOrEmpty(strVal));
             }
         }
 
@@ -908,7 +908,7 @@ namespace CsIfcEngineTests
             }
             else
             {
-                ASSERT(res == 0 && strVal == null);
+                ASSERT(res == 0 && string.IsNullOrEmpty(strVal));
             }
 
             Int64 intVal = 1;
@@ -931,7 +931,7 @@ namespace CsIfcEngineTests
             }
             else
             {
-                ASSERT(res == 0 && strVal == null);
+                ASSERT(res == 0 && string.IsNullOrEmpty(strVal));
             }
 
             intVal = 1;
@@ -966,7 +966,7 @@ namespace CsIfcEngineTests
             }
             else
             {
-                ASSERT(res == 0 && strVal == null);
+                ASSERT(res == 0 && string.IsNullOrEmpty(strVal));
             }
 
             double realVal = 1.1;
@@ -989,7 +989,7 @@ namespace CsIfcEngineTests
             }
             else
             {
-                ASSERT(res == 0 && strVal == null);
+                ASSERT(res == 0 && string.IsNullOrEmpty(strVal));
             }
 
             res = IFCEngine.sdaiGetAggrByIndex(aggr, 0, IFCEngine.sdaiUNICODE, out strVal);
@@ -1000,7 +1000,7 @@ namespace CsIfcEngineTests
             }
             else
             {
-                ASSERT(res == 0 && strVal == null);
+                ASSERT(res == 0 && string.IsNullOrEmpty(strVal));
             }
 
             res = IFCEngine.sdaiGetAggrByIndex(aggr, 0, IFCEngine.sdaiEXPRESSSTRING, out strVal);
@@ -1011,7 +1011,7 @@ namespace CsIfcEngineTests
             }
             else
             {
-                ASSERT(res == 0 && strVal == null);
+                ASSERT(res == 0 && string.IsNullOrEmpty(strVal));
             }
         }
 

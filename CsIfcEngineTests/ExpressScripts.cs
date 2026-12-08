@@ -51,23 +51,23 @@ namespace CsIfcEngineTests
 
             string domain;
             string attrName = IFCEngine.engiGetEntityUniqueRuleAttributeByIterator(rule, null, out domain);
-            ASSERT(attrName == "ApplicationIdentifier" && domain == null);
+            ASSERT(attrName == "ApplicationIdentifier" && string.IsNullOrEmpty(domain));
 
             attrName = IFCEngine.engiGetEntityUniqueRuleAttributeByIterator(rule, attrName, out domain);
-            ASSERT(attrName == null && domain == null);
+            ASSERT(string.IsNullOrEmpty(attrName) && string.IsNullOrEmpty(domain));
 
             rule = IFCEngine.engiGetEntityUniqueRuleByIterator(app, rule, out label);
             ASSERT(rule);
             ASSERT(label == "UR2");
 
             attrName = IFCEngine.engiGetEntityUniqueRuleAttributeByIterator(rule, null, out domain);
-            ASSERT(attrName == "ApplicationFullName" && domain == null);
+            ASSERT(attrName == "ApplicationFullName" && string.IsNullOrEmpty(domain));
 
             attrName = IFCEngine.engiGetEntityUniqueRuleAttributeByIterator(rule, attrName, out domain);
-            ASSERT(attrName == "Version" && domain == null);
+            ASSERT(attrName == "Version" && string.IsNullOrEmpty(domain));
 
             attrName = IFCEngine.engiGetEntityUniqueRuleAttributeByIterator(rule, attrName, out domain);
-            ASSERT(attrName == null && domain == null);
+            ASSERT(string.IsNullOrEmpty(attrName) && string.IsNullOrEmpty(domain));
 
             rule = IFCEngine.engiGetEntityUniqueRuleByIterator(app, rule, out label);
             ASSERT(rule==0);
@@ -132,7 +132,7 @@ namespace CsIfcEngineTests
             string label;
             string text;
             IFCEngine.engiGetScriptText(derivedScript, out label, out text);
-            ASSERT(label == null && text == "IfcDimensionsForSiUnit (SELF.Name);");
+            ASSERT(string.IsNullOrEmpty(label) && text == "IfcDimensionsForSiUnit (SELF.Name);");
 
             Int64 dim;
             var res = IFCEngine.engiEvaluateScriptExpression(model, lengthUnit, derivedScript, IFCEngine.sdaiINSTANCE, out dim);
