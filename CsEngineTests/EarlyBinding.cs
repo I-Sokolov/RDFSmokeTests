@@ -146,7 +146,7 @@ namespace CsEngineTests
 
 			//string 
 			string tname = texture.name;
-			ASSERT(string.IsNullOrEmpty(tname));
+			ASSERT(tname == null);
 			texture.name = "test";
 			tname = texture.name;
 			ASSERT(tname == "test");
