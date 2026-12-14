@@ -59,7 +59,7 @@ namespace CsIfcEngineTests
 
             // get_* method will return domain type if attribute domain includes null value
             string text = wall.Description;
-            ASSERT(string.IsNullOrEmpty(text)); //not set
+            ASSERT(text == null); //not set
 
             // but if null value outside of domain type, get_* method will return nullable<> type extension
             // use nullable.Isnull and nullable.Value
